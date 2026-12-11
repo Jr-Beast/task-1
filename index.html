@@ -2,70 +2,39 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A beginner-friendly demonstration of HTML5 semantic elements.">
-  <title>Semantic HTML5 Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Records – CRUD with Local Storage</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <h1>My Learning Blog</h1>
-    <p>Exploring the power of semantic HTML5</p>
-  </header>
+  <main>
+    <h1>Student records</h1>
+    <p class="sub">Add, view, edit and delete records. Data is saved in your browser’s local storage.</p>
 
-  <nav aria-label="Main navigation">
-    <a href="#home">Home</a>
-    <a href="#articles">Articles</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <main id="home">
-    <section class="intro">
-      <h2>Welcome</h2>
-      <p>This sample webpage demonstrates how semantic HTML elements give meaning
-         and structure to webpage content.</p>
+    <section class="card">
+      <form id="studentForm">
+        <label>Name <input id="name" type="text" required></label>
+        <label>Email <input id="email" type="email" required></label>
+        <label>Age <input id="age" type="number" min="1" required></label>
+        <label>Course <input id="course" type="text" required></label>
+        <div class="actions">
+          <button type="submit" id="saveBtn">Add student</button>
+          <button type="button" id="cancelBtn" class="secondary" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <div class="msg" id="msg"></div>
     </section>
 
-    <section id="articles" aria-labelledby="articles-heading">
-      <h2 id="articles-heading">Latest Articles</h2>
-      <article>
-        <header>
-          <h3>What is Semantic HTML?</h3>
-          <p class="meta">Published on <time datetime="2026-12-11">December 11, 2026</time></p>
-        </header>
-        <p>Semantic HTML uses meaningful elements such as header, nav, main,
-           article, section, aside and footer to describe the purpose of content.</p>
-        <a href="#about">Learn more about this demo</a>
-      </article>
-
-      <article>
-        <h3>Why Use Semantic Elements?</h3>
-        <p>They make pages easier to understand, maintain and navigate.
-           They also help assistive technologies interpret the page structure.</p>
-      </article>
-    </section>
-
-    <aside>
-      <h2>Quick Tip</h2>
-      <p>Use <code>&lt;nav&gt;</code> for major navigation links and
-         <code>&lt;main&gt;</code> for the page's primary content.</p>
-    </aside>
-
-    <section id="about">
-      <h2>About This Project</h2>
-      <p>This beginner project was created to practise HTML5 semantic tags
-         with a simple, responsive layout.</p>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: learner@example.com</p>
+    <section class="card table-wrap">
+      <table>
+        <thead>
+          <tr><th>#</th><th>Name</th><th>Email</th><th>Age</th><th>Course</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 My Learning Blog. Created for HTML5 practice.</p>
-  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
