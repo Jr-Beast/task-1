@@ -1,27 +1,32 @@
-# Thiranex Task 1 – Semantic HTML5
+# Thiranex Task 2 – CSS Custom Variables & Dark Mode
 
-## Project
-A responsive learning-blog webpage demonstrating HTML5 semantic elements.
+## Project overview
+A responsive webpage demonstrating CSS custom properties (variables) and a
+working light/dark theme switch.
 
-## Semantic elements used
-- `header` – introductory page header and article header
-- `nav` – main navigation links
-- `main` – primary page content
-- `section` – groups related content
-- `article` – independent article content
-- `aside` – related quick tip
-- `footer` – page footer
-- `time` – machine-readable publication date
+## Features
+- Reusable CSS custom properties declared in `:root`.
+- Dark theme values defined with `[data-theme="dark"]`.
+- JavaScript button toggles the `data-theme` attribute.
+- Responsive card layout for mobile screens.
+- Accessible button labels and keyboard focus styling.
 
 ## How to run
-1. Extract the ZIP file.
-2. Open `index.html` in a web browser.
-3. Resize the browser to check the responsive layout.
+1. Download and extract the project ZIP.
+2. Open the project folder.
+3. Double-click `index.html` to open it in Chrome, Edge or Firefox.
+4. Click the Dark mode button in the top-right corner to switch themes.
+5. Click again to return to light mode.
 
 ## Files
-- `index.html` – webpage structure
-- `style.css` – page styling and responsive layout
+- `index.html` – webpage content and structure.
+- `style.css` – CSS variables, light/dark theme styles and responsive layout.
+- `script.js` – theme-switching interaction.
 
-## Learning outcome
-This project demonstrates how semantic HTML improves page structure,
-readability, accessibility and maintainability.
+## Concepts demonstrated
+- CSS custom properties: `--variable-name`
+- Using variables: `var(--variable-name)`
+- Root selector: `:root`
+- Attribute selector: `[data-theme="dark"]`
+- JavaScript DOM attributes and click events
+- Responsive design with media queries
